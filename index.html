@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheralou Store - Ultra Neon Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- الكود الجديد الصحيح من AdBlueMedia بناءً على الصورة -->
+    <script type="text/javascript">
+        var vfhkx_CVm_reKVVc={"it":46144449,"key":"7c902"};
+    </script>
+    <script src="https://d1gl1hd4vferpn.cloudfront.net/0787ee6.js"></script>
+    
+    <style>
+        :root {
+            --bg-color: #050811;
+            --card-bg: rgba(13, 20, 38, 0.85);
+            --neon-green: #00ff66;
+            --neon-magenta: #ff007f;
+            --neon-blue: #00f2fe;
+            --text-main: #ffffff;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            background-image: radial-gradient(circle at 50% 30%, #0d1527 0%, #050811 80%);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 430px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .page {
+            display: none;
+            animation: fadeIn 0.5s ease forwards;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            background: linear-gradient(to right, #fff, var(--text-muted));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 35px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 2px solid rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border-radius: 30px;
+            padding: 35px 24px;
+            position: relative;
+            box-shadow: 0 0 25px rgba(0, 242, 254, 0.15), 
+                        0 0 50px rgba(255, 0, 127, 0.1),
+                        inset 0 0 15px rgba(255, 255, 255, 0.05);
+            animation: pulseGlow 4s infinite alternate ease-in-out;
+        }
+
+        @keyframes pulseGlow {
+            0% {
+                box-shadow: 0 0 20px rgba(0, 242, 254, 0.2), 0 0 40px rgba(0, 242, 254, 0.1);
+                border-color: rgba(0, 242, 254, 0.3);
+            }
+            100% {
+                box-shadow: 0 0 30px rgba(255, 0, 127, 0.25), 0 0 60px rgba(255, 0, 127, 0.15);
+                border-color: rgba(255, 0, 127, 0.3);
+            }
+        }
+
+        .app-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 32px;
+            object-fit: cover;
+            margin-bottom: 25px;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            color: #ffb800;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .stats span {
+            color: var(--text-muted);
+        }
+
+        .app-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+            letter-spacing: 0.5px;
+        }
+
+        .app-version {
+            color: var(--neon-blue);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            margin-bottom: 35px;
+            text-shadow: 0 0 10px rgba(0, 242, 254, 0.4);
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 18px;
+            border: none;
+            border-radius: 20px;
+            font-size: 1.2rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .btn-download {
+            background: var(--neon-green);
+            color: #050811;
+            box-shadow: 0 0 20px rgba(0, 255, 102, 0.4), inset 0 2px 4px rgba(255,255,255,0.4);
+        }
+
+        .btn-verify {
+            background: var(--neon-magenta);
+            color: #ffffff;
+            box-shadow: 0 0 20px rgba(255, 0, 127, 0.5), inset 0 2px 4px rgba(255,255,255,0.4);
+        }
+
+        .btn:hover {
+            transform: scale(1.03);
+            filter: brightness(1.2);
+            box-shadow: 0 0 30px currentcolor;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- الصفحة الأولى -->
+    <div id="page1" class="page active">
+        <header>
+            <h1>Cheralou Store</h1>
+            <p>Download the latest mobile games instantly</p>
+        </header>
+
+        <div class="card">
+            <img src="https://i.imgur.com/vHq8T1R.png" alt="Meccha Chameleon" class="app-img">
+            
+            <div class="stats">
+                🤖 🍎 <span>|</span> ⭐ 4.5 <span>|</span> ☁️ 9M+
+            </div>
+            
+            <h2 class="app-title">Meccha Chameleon</h2>
+            <div class="app-version">ONLINE LAST VERSION</div>
+            
+            <button class="btn btn-download" id="downloadBtn">DOWNLOAD NOW</button>
+        </div>
+    </div>
+
+    <!-- الصفحة الثانية -->
+    <div id="page2" class="page">
+        <header>
+            <h1>Human Verification</h1>
+            <p>Complete a quick task to start download</p>
+        </header>
+
+        <div class="card">
+            <img src="https://i.imgur.com/vHq8T1R.png" alt="Meccha Chameleon" class="app-img">
+            
+            <h2 class="app-title" style="margin-bottom: 25px;">Verification Required</h2>
+            
+            <!-- تم تعديل الدالة لـ _dS() لفتح اللوكر الجديد مباشرة -->
+            <button class="btn btn-verify" id="verifyBtn" onclick="_dS();">VERIFY NOW</button>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    const page1 = document.getElementById('page1');
+    const page2 = document.getElementById('page2');
+    const downloadBtn = document.getElementById('downloadBtn');
+
+    // الانتقال من صفحة التحميل لصفحة الفيريفاي
+    downloadBtn.addEventListener('click', () => {
+        page1.classList.remove('active');
+        page2.classList.add('active');
+    });
+</script>
+
+</body>
+</html>
